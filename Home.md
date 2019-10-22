@@ -43,6 +43,7 @@ This is a work in progress of a reconstrution of the 'emu-docs.org' wiki site th
 
 ## Chips
 
+- [[Chip-8]]
 - [[CPU 65xx]]
 - [[CPU 68k]]
 - [[CPU ARM]]
